@@ -9,13 +9,13 @@ Quellen, auf Deutsch und Englisch.
 - **Stand:** Dezember 2026
 
 *English:* A static website on open soil data from Mesa Redonda near Seville, Spain: 33 soil
-profiles in a 3D terrain plus a guided tour, map, table and charts. Final project of the course
+profiles in a 3D terrain plus a guided tour, map, table and charts. Project in the course
 “AI-supported Coding with GitHub Copilot” (University of Tübingen, 2026), built with AI tools as
 described below. The site switches between German and English.
 
 ## Anlass
 
-Die Website ist mein Abschlussprojekt im Kurs „AI-supported Coding with GitHub Copilot“ an der
+Die Website ist mein Projekt im Kurs „AI-supported Coding with GitHub Copilot“ an der
 Universität Tübingen (2026). Im Kurs ging es darum, Software mit KI-Werkzeugen zu entwickeln und
 die Ergebnisse dabei selbst zu prüfen. Begonnen hat das Projekt mit einem Dashboard zu einem
 erfundenen Datensatz; für eine räumliche Darstellung bin ich auf einen echten, offen lizenzierten
@@ -31,7 +31,7 @@ geschrieben. Ich habe Ziele und Anforderungen vorgegeben, die Ergebnisse geprüf
 | Claude Code (Anthropic) | Umsetzung von Code, Skripten und Dokumentation, Prüfung gegen die Quellen |
 | Claude Design (Anthropic) | Gestaltungsentwürfe |
 | Perplexity | Prompt für die Datensatzsuche |
-| GitHub Copilot | nachträgliche Prüfung des Codes vor der Veröffentlichung (Dezember 2026); an der Entstehung nicht beteiligt |
+| GitHub Copilot | nachträgliche Prüfung des Codes vor der Veröffentlichung (Dezember 2026) |
 
 Die Lage der Bodenprofile habe ich in QGIS kontrolliert. Sachaussagen und Kennzahlen wurden in
 einer eigenen Prüfsitzung gegen die Originalquellen und Daten nachgerechnet. Die Bodendaten
